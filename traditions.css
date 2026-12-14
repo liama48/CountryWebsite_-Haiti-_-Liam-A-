@@ -1,0 +1,84 @@
+body {
+  background-color: #e6f0ff;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+header {
+  background-color: #00209F;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  background-color: #D21034;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Wider cards so all your pictures look BIG and clear! */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+main div {
+  background-color: #ffffff;
+  border: 2px solid #00209F;
+  border-bottom: 10px solid #00209F;
+  border-radius: 15px;
+  padding: 20px;
+  width: 75%;
+}
+
+/* Main top-left photo */
+/* Main top-left photo (Bigger so it stands out as the main picture!) */
+img {
+  width: 40%;
+  height: auto;
+  float: left;
+  margin-right: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* Mini pictures (Less than half the size of the main photo — fits 5 per row!) */
+.mini {
+  width: 18%;
+  height: auto;
+  float: none;
+  margin: 4px;
+  border: 2px solid #D21034;
+  border-radius: 6px;
+}
+
+
+ul {
+  padding-left: 20px;
+}
+
+h2 {
+  color: #D21034;
+  margin-top: 0;
+}
+
+footer {
+  background-color: #00209F;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
